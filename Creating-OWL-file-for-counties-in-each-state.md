@@ -16,15 +16,16 @@ Downloaded gazetteer files from US Census (2015) from here: https://www.census.g
 ## Notes on process
 1. need to import us-integral-geography.owl
 1. need annotation properties:
- * INCITS 31
- * rdfs:label
- * editor preferred term
- * GNIS identifier (need to create this one in us-basic-geography.owl)
+ * INCITS 31 - DONE
+ * rdfs:label - DONE
+ * editor preferred term - DONE
+ * GNIS identifier (need to create this one in us-basic-geography.owl) - DONE
 1. need object properties
- * proper_continuant_part_of
+ * proper_continuant_part_of - DONE
 1. need to filter out puerto rico and washington dc
+1. need to start creating IRIs sequentially at some number than highest already assigned - DONE (starting at GEO_000000800)
 1. need to create ontology IRI - http://us-<usps>-county-geography.owl
-1. hash USPS to IRI for regions of all 50 states from us-integral-geography.owl
+1. hash USPS to IRI for regions of all 50 states and DC from us-integral-geography.owl - DONE
 1. for each row in file:
  * if usps != last usps, save current ontology file, create new one for new usps, get IRI for region of state by USPS from hash
  * create OWL individual

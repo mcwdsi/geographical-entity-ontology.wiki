@@ -29,8 +29,8 @@ Downloaded gazetteer files from US Census (2015) from here: https://www.census.g
 1. for each row in file:
  * if usps != last usps, save current ontology file, create new one for new usps, get IRI for region of state by USPS from hash
  * create OWL individual
- * annotate it with editor preferred term = NAME, USPS
- * annotate it with rdfs:label = NAME
+ * annotate it with editor preferred term = region of NAME, USPS
+ * annotate it with rdfs:label = region of NAME
  * rdf:type is geographical region
  * proper_continuant_part_of state geographical region
  * make sure you save all the axioms to the ontology

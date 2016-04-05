@@ -1,4 +1,4 @@
-Welcome to the geographical-entity-ontology wiki!
+Welcome to the geographical-entity-ontology (GEO) wiki!
 
 # Rationale and description
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" align="right" width="300" height="300"/>

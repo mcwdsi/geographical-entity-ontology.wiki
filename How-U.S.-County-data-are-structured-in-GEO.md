@@ -19,8 +19,8 @@ These individuals are connected as follows:
 
 <b>Connection of region of county to land area measurements.</b>
 Note that the modeling of the measurements is according to how the Ontology for Biomedical Investigations (OBI) specifies measurements.
-<img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-land-area-measurement.png"/>
+<a href="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-land-area-measurement.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-land-area-measurement.png"/></a>
 
 <b>Connection of region of county to the latitude and longitude of its interior point (centroid)</b>
 Again, longitude and latitude are measurements and modeled according to OBI.
-<img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-interior-point-lat-lon.png"/>
+<a href="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-interior-point-lat-lon.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-interior-point-lat-lon.png"/></a>

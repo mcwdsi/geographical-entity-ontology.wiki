@@ -1,8 +1,9 @@
-There is one OWL file for each U.S. state that contains the geographical regions of its counties (we do not yet have files for the counties as geopolitical organizations, although they is coming), of the form us-fl-county-geography.owl for Florida.  The permanent URL to the county file is then http://purl.obolibrary.org/obo/geo/us-fl-county-geography.owl 
+There is one OWL file for each U.S. state that contains the geographical regions of its counties (we do not yet have files for the counties as geopolitical organizations, although they are coming), of the form us-fl-county-geography.owl for Florida.  The permanent URL to the county file is then http://purl.obolibrary.org/obo/geo/us-fl-county-geography.owl 
 
-I generated this file using Java code I wrote that leverages the OWL API.  It processes the the U.S. Census file downloadable from the U.S. Census site.
+I generated this file using Java code I wrote that uses the OWL API.  It processes the the U.S. Census file of county data downloadable from the U.S. Census site.
 
 The OWL file includes the following for each county:
+
 1. An OWL individual for the county itself
 1. An assertion that it's a proper continuant part of the region
 1. OWL individuals for it's land area and water area (qualities)
@@ -10,3 +11,16 @@ The OWL file includes the following for each county:
 1. OWL individual for the spatial region occupied by the geographical region
 1. OWL individual for an interior point in that region
 1. OWL individuals for latitude and longitude measurements of that point
+
+These individuals are connected as follows:
+
+<b>Connection of region of county to region of its state</b>
+<img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"/>
+
+<b>Connection of region of county to land area measurements.</b>
+Note that the modeling of the measurements is according to how the Ontology for Biomedical Investigations (OBI) specifies measurements.
+<img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-land-area-measurement.png"/>
+
+<b>Connection of region of county to the latitude and longitude of its interior point (centroid)</b>
+Again, longitude and latitude are measurements and modeled according to OBI.
+<img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-interior-point-lat-lon.png"/>

@@ -15,7 +15,7 @@ The OWL file includes the following for each county:
 These individuals are connected as follows:
 
 <b>Connection of region of county to region of its state</b>
-<img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"/>
+<a href ="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"/></a>
 
 <b>Connection of region of county to land area measurements.</b>
 Note that the modeling of the measurements is according to how the Ontology for Biomedical Investigations (OBI) specifies measurements.

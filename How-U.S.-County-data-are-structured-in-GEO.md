@@ -14,13 +14,13 @@ The OWL file includes the following for each county:
 
 These individuals are connected as follows:
 
-<b>Connection of region of county to region of its state</b>
-<a href ="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"/></a>
+<p><b>Connection of region of county to region of its state</b></p>
+<a href ="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-part-of.png" width="386"/></a>
 
-<b>Connection of region of county to land area measurements.</b>
+<p><b>Connection of region of county to land area measurements.</b></p>
 Note that the modeling of the measurements is according to how the Ontology for Biomedical Investigations (OBI) specifies measurements.
 <a href="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-land-area-measurement.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-land-area-measurement.png"/></a>
 
-<b>Connection of region of county to the latitude and longitude of its interior point (centroid)</b>
+<p><b>Connection of region of county to the latitude and longitude of its interior point (centroid)</b></p>
 Again, longitude and latitude are measurements and modeled according to OBI.
 <a href="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-interior-point-lat-lon.png"><img src="https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/master/doc/county/county-region-interior-point-lat-lon.png"/></a>

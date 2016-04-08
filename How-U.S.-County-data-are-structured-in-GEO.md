@@ -1,6 +1,6 @@
 There is one OWL file for each U.S. state that contains the geographical regions of its counties (we do not yet have files for the counties as geopolitical organizations, although they are coming), of the form us-fl-county-geography.owl for Florida.  The permanent URL to the county file is then http://purl.obolibrary.org/obo/geo/us-fl-county-geography.owl 
 
-I generated this file using Java code I wrote that uses the OWL API.  It processes the the U.S. Census file of county data downloadable from the U.S. Census site.
+I generated this file using Java code I wrote that uses the OWL API.  It processes the the U.S. Census file of county data downloadable from the U.S. Census site.  The specific file I used is in this GitHub repo <a href="https://github.com/ufbmi/geographical-entity-ontology/blob/master/source_data/2015_Gaz_counties_national.txt">here</a>.
 
 The OWL file includes the following for each county:
 

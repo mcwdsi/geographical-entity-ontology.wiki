@@ -34,6 +34,7 @@ Since the defeat of the Republic of China (ROC) in 1949 at the hands of the Comm
 ## Rationale
 The definition of 'statehood' that is specified by the Montevideo Convention, and serves as the most widely-cited definition of the term, is as follows:
 > The state as a person of international law should possess the following qualifications: (a) a permanent population; (b) a defined territory; (c) government; and (d) capacity to enter into relations with the other states.
+
 Generally, any geopolitical entity that meets this definition is considered to be a *de facto* state.   
 
 That being said, China argues that this is superseded by the authority of the UN, wherein only 21 states recognize Taiwan's independence, and in which Taiwan has been barred from membership. It also argues that, because [UN Assembly Resolution 2758](https://documents-dds-ny.un.org/doc/RESOLUTION/GEN/NR0/327/74/IMG/NR032774.pdf?OpenElement) states, 

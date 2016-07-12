@@ -42,6 +42,6 @@ That being said, China argues that this is superseded by the authority of the UN
 
 However, this resolution makes no reference to the legal status of Taiwan's statehood, and was meant to clarify that only representatives from the People's Republic of China, and not Taiwan, represented China in the UN.
 
-This barring of membership to the UN is mostly a doing of Chinese political maneuvering, in which Resolution 2758 is usually invoked when attempts are made to include Taiwan into the UN. Because it is not a member of the UN and because only a small minority of UN members recognize its sovereignty, Taiwan is not considered to be a de sure state (i.e., a state according to international law).
+This barring of membership to the UN is mostly a doing of Chinese political maneuvering, in which Resolution 2758 is usually invoked when attempts are made to include Taiwan into the UN. Because it is not a member of the UN and because only a small minority of UN members recognize its sovereignty, Taiwan is not considered to be a *de jure* state (i.e., a state according to international law).
 
 Hence, because Taiwan does meet the requirements of a *de facto* state, but is only recognized by a [handful of states](https://en.wikipedia.org/wiki/Foreign_relations_of_Taiwan) as being sovereign and has essentially been barred access from the United Nations, in addition to the World Health Organization, we have decided to classify it as a *de facto* state.
